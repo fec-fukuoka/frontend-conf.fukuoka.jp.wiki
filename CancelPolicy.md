@@ -1,4 +1,4 @@
-URL: https://gist.github.com/fec-fukuoka/6a78e1752bd9e43bed691f4799eb6b6d
+URL: https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/wiki/CancelPolicy
 
 **目次**
 - [スポンサーキャンセルポリシー](#スポンサーキャンセルポリシー)
