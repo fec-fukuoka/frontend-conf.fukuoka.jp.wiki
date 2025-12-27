@@ -1,4 +1,4 @@
-URL: https://gist.github.com/fec-fukuoka/e1f9e12967c309f23b2b241139937f81
+URL: https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/wiki/CoC
 
 **目次**
 - [フロントエンドカンファレンス福岡2026行動規範](#フロントエンドカンファレンス福岡2026行動規範)
