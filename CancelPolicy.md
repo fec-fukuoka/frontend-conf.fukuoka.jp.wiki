@@ -37,12 +37,5 @@ URL: https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/wiki/CancelPolicy
 
 ## [行動規範](#行動規範)
 
-- 運営およびスポンサーは、相手方が[行動規範](https://gist.github.com/fec-fukuoka/e1f9e12967c309f23b2b241139937f81)を遵守していないと判明した場合には、催告を要することなく直ちに本契約を解除できるものとします。
+- 運営およびスポンサーは、相手方が[行動規範](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/wiki/CoC)を遵守していないと判明した場合には、催告を要することなく直ちに本契約を解除できるものとします。
 - 前項に基づく契約の解除が行われた場合、本条の表明に関して虚偽の申告をし、又は本条の確約に違反した当事者は、解除を行った相手方に対して損害賠償を請求できないものとします。
-Translate→Summarize
-Summarize→Translate
-Summarize
-Translate
-Proofread
-Rewrite (Formal)
-Rewrite (Casual)
