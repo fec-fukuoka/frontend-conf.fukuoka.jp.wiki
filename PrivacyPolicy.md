@@ -53,10 +53,3 @@ URL: https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/wiki/PrivacyPolicy
 当カンファレンスは、収集した個人情報を個人情報保護法に基づき業務委託先以外の第三者に対して開示又は提供しないものとします。
 
 - 2025 年 12 月 15 日 フロントエンドカンファレンス福岡2026の開催に向けて、制定
-Translate→Summarize
-Summarize→Translate
-Summarize
-Translate
-Proofread
-Rewrite (Formal)
-Rewrite (Casual)
