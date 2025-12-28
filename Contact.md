@@ -1,5 +1,3 @@
-# Contact
-
 Frontend Conference Fukuoka へのお問い合わせ方法です。
 
 ## 一般的なお問い合わせ
