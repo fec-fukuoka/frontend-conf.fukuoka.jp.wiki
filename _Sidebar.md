@@ -1,7 +1,8 @@
 ## Frontend Conference Fukuoka
 
-### 📋 イベント情報/About
+### 📋 概要/About
 - [Home](Home)
+- [公式サイト](https://frontend-conf.fukuoka.jp)
 
 ### 🎤 スピーカー/For Speakers
 - [CFP](Call for Proposals Workflow)
