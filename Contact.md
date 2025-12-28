@@ -4,11 +4,11 @@ Frontend Conference Fukuoka へのお問い合わせ方法です。
 
 ## 一般的なお問い合わせ
 
-[fec.fukuoka@gmail.com](mailto:info@frontend-conf.fukuoka.jp)
+[fec.fukuoka@gmail.com](mailto:info@frontend-conf.fukuoka.jp)にご連絡ください。
 
 ## スピーカーの方
 
-スピーカー・CFP に関するお問い合わせ: [GitHub Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/02_sponsors) または[fec.fukuoka@gmail.com](mailto:fec.fukuoka@gmail.com?subject=[スピーカー問い合わせ])から ご連絡ください。
+スピーカー・CFP に関するお問い合わせ: [GitHub Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/02_sponsors) または[fec.fukuoka@gmail.com](mailto:fec.fukuoka@gmail.com?subject=[スピーカー問い合わせ])からご連絡ください。
 
 ## スポンサーの方
 
@@ -21,10 +21,10 @@ Frontend Conference Fukuoka へのお問い合わせ方法です。
 
 ## 💬 Community
 
-その他のご質問や提案は、以下をご利用ください:
+その他のご質問や提案は、内容に応じて以下をご利用ください:
 
-- **[GitHub Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions)** - 質問・提案・相談
-- **[X](https://x.com/fec_fukuoka)** - 最新情報・お知らせ
+- **[GitHub Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions)**
+- 公式**[X](https://x.com/fec_fukuoka)** DM
 
 ---
 
