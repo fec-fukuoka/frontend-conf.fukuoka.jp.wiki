@@ -10,7 +10,7 @@ Frontend Conference Fukuoka の公式 Wiki へようこそ！
 
 ### 🎤 For Speakers
 
-- **[Call for Proposals (CFP)](Call-for-Proposals)** - スピーカー募集
+- **[Call for Proposals (CFP)](Call-for-Proposals)** - CFP のプロセスについて
 
 ### 📜 Policies
 
