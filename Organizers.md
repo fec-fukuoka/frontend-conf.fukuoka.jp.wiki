@@ -18,16 +18,6 @@ Frontend Conference Fukuoka の運営チームです。
       <a href="https://sakupi01.com" title="X">Bio</a>
     </td>
     <!-- 追加 -->
-    <td align="center">
-      <a href="https://github.com/username">
-        <img src="https://github.com/username.png" width="100px;" alt="username"/>
-        <br />
-        <sub><b>Display Name</b></sub>
-      </a>
-      <br />
-      <a href="https://twitter.com/username" title="Twitter">🐦</a>
-      <a href="https://example.com" title="Website">🌐</a>
-    </td>
   </tr>
 </table>
 
