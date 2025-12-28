@@ -12,6 +12,10 @@
 - [Privacy Policy](PrivacyPolicy)
 - [Cancel Policy](CancelPolicy)
 
+### 🗣️ 組織/Organization
+- [Organizers](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/wiki/Organizers)
+- [Contact](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/wiki/Contact)
+
 ### 🔗 リンク/Links
 - [公式サイト](https://frontend-conf.fukuoka.jp)
 - [Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions)
