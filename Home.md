@@ -2,7 +2,7 @@
 
 Frontend Conference Fukuoka の公式 Wiki へようこそ！
 
-この Wiki は、カンファレンスに関する不変的な情報を集約するための場所として活用されます。
+この Wiki は、カンファレンスに関するほぼ不変の情報を集約するための場所です。
 個別のイベントに関する情報は、Annoucement を参照ください。
 
 ## クイックリンク / Quick Links
