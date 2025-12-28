@@ -1,5 +1,3 @@
-URL: https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/wiki/CancelPolicy
-
 **目次**
 - [スポンサーキャンセルポリシー](#スポンサーキャンセルポリシー)
 - [損害責任・管理責任](#損害責任・管理責任)
