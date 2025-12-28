@@ -1,5 +1,3 @@
-URL: https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/wiki/PrivacyPolicy
-
 **目次**
 - [プライバシーポリシー](#プライバシーポリシー)
 - [個人情報の定義](#個人情報の定義)
