@@ -12,7 +12,7 @@ Frontend Conference Fukuoka へのお問い合わせ方法です。
 
 ## スポンサーの方
 
-[GitHub Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/02_sponsors) またはスポンサーキットに記載のお問い合わせフォームからご連絡ください。
+スポンサーキットに記載のお問い合わせフォームまたは[GitHub Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/02_sponsors) または[fec.fukuoka@gmail.com](mailto:fec.fukuoka@gmail.com?subject=[スポンサー問い合わせ])にご連絡ください。
 
 ## 行動規範違反の報告
 
