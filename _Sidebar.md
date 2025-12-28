@@ -5,7 +5,7 @@
 - [公式サイト](https://frontend-conf.fukuoka.jp)
 
 ### 🎤 スピーカー/For Speakers
-- [CFP](Call for Proposals Workflow)
+- [CFP](CallforProposalsWorkflow)
 
 ### 📜 ポリシー/Policies
 - [CoC](CoC)
