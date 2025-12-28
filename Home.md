@@ -4,7 +4,7 @@ Frontend Conference Fukuoka の公式 Wiki へようこそ！
 
 この Wiki は、カンファレンスのプロセス・ポリシーに関する情報を提供するものです。
 
-一般向け情報は[公式サイト](https://frontend-conf.fukuoka.jp)を、カンファレンスに関する Q&A/フィードバックは [Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/)を参照ください。
+一般向け情報は[公式サイト](https://frontend-conf.fukuoka.jp)を、カンファレンスに関する Q&A/フィードバックは [Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/)をご利用ください。
 
 ## Quick Links
 
