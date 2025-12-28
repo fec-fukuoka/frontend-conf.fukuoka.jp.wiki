@@ -8,17 +8,17 @@ Frontend Conference Fukuoka の公式 Wiki へようこそ！
 
 ## Quick Links
 
-### About CFP & For Speakers
+### 🎤 For Speakers
 
 - **[Call for Proposals (CFP)](Call-for-Proposals)** - スピーカー募集
 
-### Policies
+### 📜 Policies
 
 - **[Code of Conduct (CoC)](CoC)** - 行動規範
 - **[Privacy Policy](PrivacyPolicy)** - プライバシーポリシー
 - **[Cancel Policy](CancelPolicy)** - キャンセルポリシー
 
-### Organization
+### 🗣️ Organization
 
 - **[Organizers](Organizers)** - 運営チーム
 - **[Contact](Contact)** - お問い合わせ
