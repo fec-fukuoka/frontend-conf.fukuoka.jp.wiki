@@ -24,7 +24,7 @@ Frontend Conference Fukuoka へのお問い合わせ方法です。
 その他のご質問や提案は、内容に応じて以下をご利用ください:
 
 - **[GitHub Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions)**
-- 公式**[X](https://x.com/fec_fukuoka)** DM
+- 公式 **[X](https://x.com/fec_fukuoka)** DM
 
 ---
 
