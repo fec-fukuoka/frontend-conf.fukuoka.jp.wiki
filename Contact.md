@@ -8,7 +8,7 @@ Frontend Conference Fukuoka へのお問い合わせ方法です。
 
 ## スピーカーの方
 
-スピーカー・CFP に関するお問い合わせ: [GitHub Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/02_sponsors) または [Call for Proposals](Call-for-Proposals) ページから Issue を作成してください。
+スピーカー・CFP に関するお問い合わせ: [GitHub Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/02_sponsors) または[fec.fukuoka@gmail.com](mailto:fec.fukuoka@gmail.com?subject=[スピーカー問い合わせ])から ご連絡ください。
 
 ## スポンサーの方
 
