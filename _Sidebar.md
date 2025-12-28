@@ -1,26 +1,18 @@
 ## Frontend Conf Fukuoka
 
-### 📋 イベント情報
+### 📋 イベント情報/About
 - [Home](Home)
-- [FAQ](FAQ)
-- [Timeline](Timeline)
 
-### 🎤 スピーカー
+### 🎤 スピーカー/For Speakers
 - [CFP](Call-for-Proposals)
-- [Speaker Guide](Speaker-Guide)
 
-### 💼 スポンサー
-- [Sponsorship](Sponsorship)
-- [Sponsor Benefits](Sponsor-Benefits)
-
-### 🙋 ボランティア
-- [Volunteer Guide](Volunteer-Guide)
-
-### 📜 ポリシー
+### 📜 ポリシー/Policies
 - [CoC](CoC)
 - [Privacy Policy](PrivacyPolicy)
 - [Cancel Policy](CancelPolicy)
 
-### 🔗 リンク
+### 🔗 リンク/Links
 - [公式サイト](https://frontend-conf.fukuoka.jp)
 - [Discussions](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions)
+- [X](https://x.com/fec_fukuoka)
+- [connpass](https://fec-fukuoka.connpass.com/)
