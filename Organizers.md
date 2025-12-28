@@ -21,10 +21,6 @@ Frontend Conference Fukuoka の運営チームです。
   </tr>
 </table>
 
-## Join Us
-
-運営メンバーやボランティアとして参加したい方は、 [Contact](Contact) からお気軽にご連絡ください。
-
 ---
 
 [← Back to Home](Home)
