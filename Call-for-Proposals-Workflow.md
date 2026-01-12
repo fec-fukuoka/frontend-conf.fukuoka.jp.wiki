@@ -12,17 +12,17 @@ Frontend Conf Fukuoka で登壇プロポーザルを募集する場合の、プ�
    - 修正後は自動的に再チェックされます
 
 3. **運営によるレビュー・承認**
-   - 基本的な内容が揃っていれば、`status: reviewing` ラベルが付与され、運営チームが Issue をレビューします
-   - 採択されると `status: approved` ラベルが付与されます
+   - 基本的な内容が揃っていれば、[`status: reviewing`](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22status%3A%20reviewing%22) ラベルが付与され、運営チームが Issue をレビューします
+   - 採択されると [`status: approved`](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22status%3A%20approved%22) ラベルが付与されます
 
 4. **サイト反映**
    - 採択されたプロポーザルは、登壇内容をサイトに反映するための PR が自動的に作成されます
    - マージされると自動的にサイトに反映されます
-   - **Issueは開いたまま**になり、`accepted-proposal` ラベルが付与されます
+   - **Issueは開いたまま**になり、[`accepted-proposal`](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/issues?q=is%3Aissue%20state%3Aopen%20label%3Aaccepted-proposal) ラベルが付与されます
 
 5. **内容の更新**
    - 採択後でも、Issue を編集することで内容の更新を受付ます
-   - 更新後は再度運営が確認し、`status: approved` ラベルが付与されれば、登壇内容を更新する新しい PR が作成されます
+   - 更新後は再度運営が確認し、[`status: approved`](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22status%3A%20approved%22) ラベルが付与されれば、登壇内容を更新する新しい PR が作成されます
 
 ---
 
