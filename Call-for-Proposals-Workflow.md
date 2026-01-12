@@ -8,7 +8,7 @@ Frontend Conf Fukuoka で登壇プロポーザルを募集する場合の、プ�
      - **ゲストスピーカー** - Issue テンプレートの「Proposal_ゲスト/Guest」を選択
 
 2. **内容確認**
-   - テンプレートの内容に不足があればコメントでフィードバックされます。Issue の内容を Edit して修正してください
+   - テンプレートの内容に不足があれば [fec-fukuoka-bot](https://github.com/apps/fec-fukuoka-bot) からコメントでフィードバックされます。Issue の内容を Edit して修正してください
    - 修正後は自動的に再チェックされます
 
 3. **運営によるレビュー・承認**
