@@ -29,6 +29,8 @@
   * **スクリーン**: 前面スクリーン＋後面ミニサイズ2枚 
   * **ネットワーク**: 会場 Wi-Fi 完備、各テーブルに有線 LAN ＆ 電源完備 
 
+<img width="602" height="452" alt="image" src="https://github.com/user-attachments/assets/e37d18c1-7199-4718-b7a0-ea85a8115af4" />
+
 * **スライド要件**:
   * **解像度**: 16:9 推奨
   * **フォント**: 埋め込み済み PDF またはご自身の PC 持ち込み（HDMI 出力）を想定しています。
