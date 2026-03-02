@@ -28,10 +28,11 @@
   * **接続**: HDMI 接続対応 
   * **スクリーン**: 前面3枚＋後面2枚 
   * **ネットワーク**: 会場 Wi-Fi 完備、各テーブルに有線 LAN ＆ 電源完備 
+    * [施設紹介 | 九州産業大学情報科学部](https://www.is.kyusan-u.ac.jp/facilities.html)
 
 | 12107 | 12216 |
 | ---- | ---- |
-| <img width="602" height="452" alt="image" src="https://github.com/user-attachments/assets/e37d18c1-7199-4718-b7a0-ea85a8115af4" /> | <img width="596" height="446" alt="image" src="https://github.com/user-attachments/assets/8f7830fd-68f1-47c3-ac4a-9773f06dacb3" /> |
+| <img alt="image" src="https://github.com/user-attachments/assets/e37d18c1-7199-4718-b7a0-ea85a8115af4" /> | <img alt="image" src="https://github.com/user-attachments/assets/8f7830fd-68f1-47c3-ac4a-9773f06dacb3" /> |
 
 
 * **スライド要件**:
