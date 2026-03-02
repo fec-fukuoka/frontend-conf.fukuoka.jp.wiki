@@ -11,6 +11,7 @@ Frontend Conference Fukuoka の公式 Wiki へようこそ！
 ### 🎤 For Speakers
 
 - **[Call for Proposals (CFP)](Call-for-Proposals-Workflow)** - CFP のプロセスについて
+- **[Speaker Info Dock](Speaker-Info-Dock)** - スピーカー向けご案内
 
 ### 📜 Policies
 
