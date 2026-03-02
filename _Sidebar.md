@@ -6,6 +6,7 @@
 
 ### 🎤 スピーカー/For Speakers
 - [CFP](Call-for-Proposals-Workflow)
+- [Speaker Info Dock](Speaker-Info-Dock)
 
 ### 📜 ポリシー/Policies
 - [CoC](CoC)
