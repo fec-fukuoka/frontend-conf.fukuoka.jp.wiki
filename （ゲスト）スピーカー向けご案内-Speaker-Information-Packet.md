@@ -26,10 +26,13 @@
 * **会場設備 (Room A: 12107教室の場合)**:
   * **収容人数**: 約240名 
   * **接続**: HDMI 接続対応 
-  * **スクリーン**: 前面スクリーン＋後面ミニサイズ2枚 
+  * **スクリーン**: 前面3枚＋後面2枚 
   * **ネットワーク**: 会場 Wi-Fi 完備、各テーブルに有線 LAN ＆ 電源完備 
 
-<img width="602" height="452" alt="image" src="https://github.com/user-attachments/assets/e37d18c1-7199-4718-b7a0-ea85a8115af4" />
+| 12107 | 12216 |
+| ---- | ---- |
+| <img width="602" height="452" alt="image" src="https://github.com/user-attachments/assets/e37d18c1-7199-4718-b7a0-ea85a8115af4" /> | <img width="596" height="446" alt="image" src="https://github.com/user-attachments/assets/8f7830fd-68f1-47c3-ac4a-9773f06dacb3" /> |
+
 
 * **スライド要件**:
   * **解像度**: 16:9 推奨
