@@ -28,7 +28,7 @@ A: 福岡で開催される Web 技術に特化したコミュニティカンフ
 
 #### Q: 参加費はいくらですか？
 
-A: イベントや開催年度によって異なります。詳しくは、 [Announcements](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/announcements) で参加イベントの詳細をご確認ください。
+A: イベントや開催年度によって異なります。詳しくは、 [Announcements](https://frontend-conf.fukuoka.jp/2026/news) で参加イベントの詳細をご確認ください。
 
 #### Q: 誰でも参加できますか？
 
@@ -48,15 +48,15 @@ A: React、Vue、Svelte などのフロントエンドエコシステム、Web �
 
 #### Q: いつから参加登録できますか？
 
-A: イベントや開催年度によって異なります。詳しくは、 [Announcements](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/announcements) で参加イベントの詳細をご確認ください。
+A: イベントや開催年度によって異なります。詳しくは、 [Announcements](https://frontend-conf.fukuoka.jp/2026/news) で参加イベントの詳細をご確認ください。
 
 #### Q: 登録方法は？
 
-A: イベントや開催年度によって異なります。詳しくは、 [Announcements](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/announcements) で参加イベントの詳細をご確認ください。
+A: イベントや開催年度によって異なります。詳しくは、 [Announcements](https://frontend-conf.fukuoka.jp/2026/news) で参加イベントの詳細をご確認ください。
 
 #### Q: 定員はありますか？
 
-A: はい。会場の都合上、定員があります。詳しくは、 [Announcements](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/announcements) で参加イベントの詳細をご確認ください。
+A: はい。会場の都合上、定員があります。詳しくは、 [Announcements](https://frontend-conf.fukuoka.jp/2026/news) で参加イベントの詳細をご確認ください。
 
 #### Q: キャンセルはできますか？
 
@@ -76,11 +76,11 @@ A: 迷惑メールフォルダをご確認ください。それでも見つか�
 
 #### Q: 会場はどこですか？
 
-A: 基本的には福岡市内の会場で予定されますが、イベントや開催年度によって異なる可能性があります。詳しくは、 [Announcements](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/announcements) で参加イベントの詳細をご確認ください。
+A: 基本的には福岡市内の会場で予定されますが、イベントや開催年度によって異なる可能性があります。詳しくは、 [Announcements](https://frontend-conf.fukuoka.jp/2026/news) で参加イベントの詳細をご確認ください。
 
 #### Q: 駐車場はありますか？
 
-A: 基本的にはありません。公共交通機関のご利用をお願いしています。イベントや開催年度によって異なりますので、詳しくは、 [Announcements](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/announcements) で参加イベントの詳細をご確認ください。
+A: 基本的にはありません。公共交通機関のご利用をお願いしています。イベントや開催年度によって異なりますので、詳しくは、 [Announcements](https://frontend-conf.fukuoka.jp/2026/news) で参加イベントの詳細をご確認ください。
 
 #### Q: アクセスは？
 
@@ -96,7 +96,7 @@ A: TODO
 
 #### Q: 何時に来ればいいですか？
 
-A: 受付開始時間はイベントや開催年度によって異なります。詳しくは、 [Announcements](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/announcements) で参加イベントの詳細をご確認ください。
+A: 受付開始時間はイベントや開催年度によって異なります。詳しくは、 [Announcements](https://frontend-conf.fukuoka.jp/2026/news) で参加イベントの詳細をご確認ください。
 
 #### Q: 受付に必要なものは？
 
@@ -132,7 +132,7 @@ A: [Call for Proposals (CFP)](Call-for-Proposals) をご確認の上、CFP Issue
 
 #### Q: CFP の締切はいつですか？
 
-A: イベントや開催年度によって異なります。詳しくは、 [Announcements](https://github.com/fec-fukuoka/frontend-conf.fukuoka.jp/discussions/categories/announcements) で参加イベントの詳細をご確認ください。
+A: イベントや開催年度によって異なります。詳しくは、 [Announcements](https://frontend-conf.fukuoka.jp/2026/news) で参加イベントの詳細をご確認ください。
 
 #### Q: 旅費・宿泊費は支給されますか？
 
