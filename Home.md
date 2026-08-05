@@ -13,6 +13,10 @@ Frontend Conference Fukuoka の公式 Wiki へようこそ！
 - **[Call for Proposals (CFP)](Call-for-Proposals-Workflow)** - CFP のプロセスについて
 - **[Speaker Info Dock](Speaker-Info-Dock)** - スピーカー向けご案内
 
+### 🎪 Community
+
+- **[Sub-Events 2026](Sub-Events-2026)** - コミュニティサブイベントの登録・掲載について
+
 ### 📜 Policies
 
 - **[Code of Conduct (CoC)](CoC)** - 行動規範
