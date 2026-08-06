@@ -9,7 +9,7 @@
 - [Speaker Info Dock](Speaker-Info-Dock)
 
 ### 🎪 コミュニティ/Community
-- [Sub-Events 2026](Sub-Events-2026)
+- [Sub-Events](Sub-Events)
 
 ### 📜 ポリシー/Policies
 - [CoC](CoC)

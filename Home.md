@@ -15,7 +15,7 @@ Frontend Conference Fukuoka の公式 Wiki へようこそ！
 
 ### 🎪 Community
 
-- **[Sub-Events 2026](Sub-Events-2026)** - コミュニティサブイベントの登録・掲載について
+- **[Sub-Events](Sub-Events)** - コミュニティサブイベントの登録・掲載について
 
 ### 📜 Policies
 
