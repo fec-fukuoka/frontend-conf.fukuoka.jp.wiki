@@ -22,7 +22,7 @@ Issue の作成・編集のたびに自動チェックが走り、結果が Issu
 
 掲載先の年度ページは**開始日時の年**で自動的に決まります（例: 開始が 2026 年のイベントは `/2026/sub-events` に掲載）。
 
-解析できない Issue は掲載されません。理由は Issue の自動チェックコメント、または Netlify Functions のログ（`[sub-events] skip issue #N: ...`）で確認できます。
+解析できない Issue は掲載されません。修正すべき項目は Issue のチェックコメントで確認できます。
 
 ## 掲載を止める方法
 
@@ -33,19 +33,7 @@ Issue を close するか、`sub-event` ラベルを外してください。キ�
 - 各イベントカードの「Google カレンダーに追加」リンク
 - 全イベントの購読フィード: `https://frontend-conf.fukuoka.jp/sub-events.ics`（年度ページの `/2026/sub-events.ics` へ転送されます）
 
-## 運営向け: 仕組みと設定
-
-### データフローとキャッシュ
-
-サイトが GitHub REST API から `open` + `sub-event` の Issue を取得し、Issue Form 本文をパースして表示します（`/2026/sub-events`・`/api/sub-events`・`/2026/sub-events.ics`）。Netlify CDN で 5 分キャッシュ + 1 時間 stale-while-revalidate のため、**登録・編集・削除の反映には最大数分かかります**。
-
-Issue 作成・編集時のバリデーションは `.github/workflows/validate-sub-event.yml` が実行します。判定にはサイト掲載時と同一のパーサー（`src/lib/sub-events/parser.ts` を `scripts/validate-sub-event-issue.ts` 経由で実行）を使っているため、チェック結果と実際の掲載可否がズレることはありません。
-
-### SUB_EVENTS_GITHUB_TOKEN
-
-- **用途**: GitHub API の認証。レート制限が 60 req/h（未認証・共有 IP）→ 5,000 req/h になります。Netlify の環境変数に設定します
-- **権限**: 対象リポジトリの Issues: Read のみ（fine-grained PAT 推奨）
-- **未設定時の挙動**: 未認証アクセスにフォールバックします。ローカル開発は未設定で問題ありませんが、本番では設定を推奨します。レート制限超過時は新規取得が失敗しますが、CDN の stale 配信により直近 1 時間以内のデータは表示され続けます
+## 運営向け
 
 ### 年度更新時に変更する箇所
 
@@ -54,18 +42,3 @@ Issue 作成・編集時のバリデーションは `.github/workflows/validate-
 1. `src/pages/<新年度>/sub-events.astro` と `sub-events.ics.ts` を新年度ディレクトリへ複製し、それぞれの `EDITION_YEAR` を更新
 2. `netlify.toml` の `/sub-events`・`/sub-events.ics` リダイレクト先を新年度に向ける（`/` → `/<新年度>/` の更新と同じタイミング）
 3. `src/data/navigation.ts` のパスを更新
-
-### ローカルでの確認方法
-
-```bash
-pnpm install
-pnpm dev
-```
-
-- `http://localhost:4321/2026/sub-events?hl=ja`（`?hl=en` で英語）
-- `http://localhost:4321/api/sub-events`
-- `http://localhost:4321/2026/sub-events.ics`
-
-トークンなしで実 GitHub API にアクセスします（60 req/h）。パーサー等の単体テストは `pnpm test`、Issue バリデーションの単体実行は `ISSUE_NUMBER=1 ISSUE_BODY="$(cat body.md)" pnpm exec tsx scripts/validate-sub-event-issue.ts` で確認できます。
-
-※ `/sub-events` の年度非依存 URL（netlify.toml のリダイレクト）は `astro dev` では効きません。Deploy Preview で確認してください。
