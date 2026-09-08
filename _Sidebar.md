@@ -12,7 +12,7 @@
 - [Sub-Events](Sub-Events)
 
 ### 📜 ポリシー/Policies・規約/Terms and Conditions
-- [Wi-Fi利用規約](Wi-Fi_利用規約)
+- [Wi-Fi利用規約](Wi‐Fi-利用規約)
 - [CoC](CoC)
 - [Privacy Policy](PrivacyPolicy)
 - [Cancel Policy](CancelPolicy)
